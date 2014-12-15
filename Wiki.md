@@ -22,7 +22,11 @@
 
 + [Encapsulación de la aplicación en un contenedor Docker](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/ContenedorDocker.md)
 
++ [Encapsulación de la aplicación en un contenedor Docker: install_docker.sh](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/install_docker.sh)
+
 + [Despliegue de la aplicación en una jaula](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/auto-jaula.md)
+
++ [Despliegue de la aplicación en una jaula: install.sh](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/install.sh)
 
 + [Herramientas de testeo para Django](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/testing_tools_django.md)
 

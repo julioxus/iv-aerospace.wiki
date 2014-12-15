@@ -20,9 +20,12 @@
 
 ##Creación de un entorno de pruebas para la aplicación##
 
+###Contenedor Docker###
 + [Encapsulación de la aplicación en un contenedor Docker](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/ContenedorDocker.md)
 
 + [Encapsulación de la aplicación en un contenedor Docker: install_docker.sh](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/install_docker.sh)
+
+###Jaula###
 
 + [Despliegue de la aplicación en una jaula](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/auto-jaula.md)
 

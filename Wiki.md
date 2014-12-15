@@ -20,7 +20,9 @@
 
 ##Creación de un entorno de pruebas para la aplicación##
 
-* [Encapsulación de la aplicación en un contenedor Docker](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/ContenedorDocker.md)
-* [Despliegue de la aplicación en una jaula](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/auto-jaula.md)
++ [Encapsulación de la aplicación en un contenedor Docker](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/ContenedorDocker.md)
 
-> Todos los procesos están automatizados mediante scripts
++ [Despliegue de la aplicación en una jaula](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/auto-jaula.md)
+
+###Scripts automatizados###
+    * [Script creación de jaula e instalación de la aplicación](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/jaula.sh)

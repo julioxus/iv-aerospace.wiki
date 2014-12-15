@@ -25,4 +25,4 @@
 + [Despliegue de la aplicación en una jaula](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/auto-jaula.md)
 
 ###Scripts automatizados###
-    * [Script creación de jaula e instalación de la aplicación](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/jaula.sh)
++ [Script creación de jaula e instalación de la aplicación](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/jaula.sh)

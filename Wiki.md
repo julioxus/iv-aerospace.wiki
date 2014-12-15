@@ -35,5 +35,6 @@
 
 + [Herramientas de testeo para Django](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/testing_tools_django.md)
 
++ [Test de disponibilidad de la aplicación](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/test_disponibilidad.md)
 ###Scripts automatizados###
 + [Script creación de jaula e instalación de la aplicación](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/jaula.sh)

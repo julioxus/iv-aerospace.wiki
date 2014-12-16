@@ -43,4 +43,4 @@
 ###Acta de reunión###
 
 
-+ [Reunión 16/12/2014](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/actaSamuel.md)
++ [Reunión 15/12/2014](https://github.com/julioxus/iv-aerospace/blob/master/Hito3/actaSamuel.md)
